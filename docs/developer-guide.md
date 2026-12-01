@@ -10,3 +10,6 @@ Initial import publication independently verified at `d2be9721ce8b7557bf6f2cfaf1
 
 ## H01
 See [H01 validation](validation/stf-00-a1-h01.md) and updated [serial bench](integration/serial-bench-v0.md), [database authority](integration/database-authority.md) and [roadmap](roadmap.md). Earlier pending-hardware status is historical.
+
+## A2-A evidence collection
+Read docs/validation/stf-00-a2-a.md and local historical inventory. AVR: run `make avr-resource-report` at AVR root; two builds without USB, evidence ZIP under runtime/avr-resource. Review reference match and provide ZIP to Web. Core/Web: no legacy application execution. Follow synchronized acceptance and publication gates.
