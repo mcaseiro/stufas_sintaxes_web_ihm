@@ -1,67 +1,71 @@
 {
   "format": "CC-REVIEWED-OVERLAY-1",
-  "base_commit": "6702d952588f10a89053f0ba458589044ef630c3",
-  "milestone": "STF-02-A",
+  "base_commit": "82c446f164b0f255088f1956e2f490a083658647",
+  "milestone": "STF-02-B1",
   "files": {
     "Makefile": {
-      "sha256": "3aad26683e95599f735907b15cfdc882dbfeab95d634a45483db35389695d944",
-      "bytes": 4535
+      "sha256": "d8883ecc75d87b2666c87f23680cbc75c7b5d573a7b22c3d70b220e413750cae",
+      "bytes": 4615
     },
     "audit/kb-events.jsonl": {
-      "sha256": "9af19e7538169a3172f51af8451a0755d585709436d5ea160033ac0622c84ea8",
-      "bytes": 28291
+      "sha256": "ac555cd77f3c2e90879efbe38ee94a9b24f3f95ee7dfb87697418628604d4973",
+      "bytes": 31354
     },
     "docs/developer-guide.md": {
-      "sha256": "7badbb0cfa5e2ee3a8e647df8ef766c31d15724e8348ddb156c58f506a3c59e8",
-      "bytes": 4454
+      "sha256": "b39878bdc09b72bffcd35c1aaff66d99671d206876f11f3b4d11ab9c1d587bc3",
+      "bytes": 4700
     },
     "docs/integration/README.md": {
-      "sha256": "2c5300499d560b718847af00f085f7898890bd804984d0daa18c6a3cc2db6a8a",
-      "bytes": 2769
+      "sha256": "2bc18ddf8eb35f2e5c10662214f2687dd135974d7938a4bea111540cbde8c73b",
+      "bytes": 3015
     },
     "docs/roadmap.md": {
-      "sha256": "778fce63eb581c69c9514db79887e450e88485ae9d951b1916380898c7f91d92",
-      "bytes": 6255
+      "sha256": "07d7f56b0e0e997cca857fbc0902c85b2e84e82b3038fb76f463425fba99040b",
+      "bytes": 6217
     },
-    "docs/validation/stf-02-a.md": {
-      "sha256": "7c002cb8a680b58879951df6e682388c884dee7033e9d02391d262517df3a4ec",
-      "bytes": 7277
+    "docs/validation/stf-02-b1.md": {
+      "sha256": "a1045ff88e62c0d18a9b1eb5db8990bcdc406a516f897c0bd01b423a1a10b153",
+      "bytes": 1695
     },
-    "knowledge/checkpoints/stufas/STF_02_A_20261201.md": {
-      "sha256": "f56d7811c2b845492bede94b41cce8f109fa481182262c58b99f7ed2d0fababd",
-      "bytes": 7389
+    "doctrine/project/extensions/20261201_LOG_EVIDENCE.md": {
+      "sha256": "a0655a2a5ec3720b9b793078c650c226d2a7290998dd4d3e81844758b3b9a948",
+      "bytes": 2613
     },
-    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF02A.md": {
-      "sha256": "5c29e904637be1201a084c32695438a82487627609d4c5e65af5e1eec4698dc3",
-      "bytes": 9821
+    "knowledge/checkpoints/stufas/STF_02_B1_20261201.md": {
+      "sha256": "fdcdae21f2e176947fc042fee2c60dcaefd097240d4f787573722ac134d550b6",
+      "bytes": 2044
     },
-    "knowledge/decisions/stufas/PROTECTED_MEMORY_20261201.md": {
-      "sha256": "82a8c5d2126a86a75ee55f367af3a4df8eaf1174f681593056bfdaf58259fe10",
-      "bytes": 5117
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF02B1.md": {
+      "sha256": "3c1ce95be85a624b50456f560047fa621ae16f6d0397a6c2e66b3c55a6dca77f",
+      "bytes": 11615
     },
-    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF02A.md": {
-      "sha256": "1f455788e1da6449323d2da0b35b4ca203378e077bc4861b2c149349defb918f",
-      "bytes": 605
+    "knowledge/decisions/stufas/SCHEDULED_EXECUTION_20261201.md": {
+      "sha256": "c379e0dd82ca05cb34d2867fe8a2a207879a07aa9f33feacf005105f8768885e",
+      "bytes": 5676
     },
-    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF02A.md": {
-      "sha256": "f8772eff458d833beab5d4fe0534ab46c02d8e0249f878d2bee450a2337cb257",
-      "bytes": 6616
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF02B1.md": {
+      "sha256": "fde0564ab3696d7c4b15d6056938517018bcbf5f12f240737e3756245c8ef5c4",
+      "bytes": 681
+    },
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF02B1.md": {
+      "sha256": "14efb0d5746c1e169fe21ea2a88fd694d26d5f0db0e0f85d6f0021ced95ba96d",
+      "bytes": 6573
     },
     "prompts/STUFAS_CONTINUATION.md": {
-      "sha256": "b5cc0d747eb9bbfe0ea1908893789d59ab7bc25e4bcc00f3a1bd1d9e5711a6ec",
-      "bytes": 1199
-    },
-    "protocol/4bcp/protected-capabilities.json": {
-      "sha256": "d274c36900f9fb1a1e9679ccc3318697bfc2f5626d5ab5c7a21c4a9b66a9cdc3",
-      "bytes": 577
-    },
-    "scripts/protected_check.py": {
-      "sha256": "3d6d55fdb2f9870a4dee56e524a90f29d59c0b34a02c2a4fdca26d335cfb81fc",
-      "bytes": 4137
-    },
-    "tests/test_protected_contract.py": {
-      "sha256": "76649917f544f7f16448ea5fd7b3f92c69da2576fd2f1e58ec63eaa9f1ca7d07",
+      "sha256": "b51e5ee2c5ab8798d1b800a44c7b425457bb8fb3d79782f46e6286e2449d1095",
       "bytes": 885
+    },
+    "protocol/4bcp/scheduled-capabilities.json": {
+      "sha256": "3bf5e594731a92addc757b78cdddce4b35505e3efa6feb741f8ce87e2ebc2183",
+      "bytes": 745
+    },
+    "scripts/scheduled_check.py": {
+      "sha256": "597ff89976976553fdb90abc5dcd11c03a8dce4008ea98d95552c6093f7d59a7",
+      "bytes": 2868
+    },
+    "tests/test_scheduled_contract.py": {
+      "sha256": "44757902f8889b6fcc0058207dbcc23dc8cf7599be76f7aed59598acacf6a4fa",
+      "bytes": 839
     }
   },
   "tracked_paths": [
@@ -111,6 +115,7 @@
     "docs/validation/stf-01-a.md",
     "docs/validation/stf-01-b.md",
     "docs/validation/stf-02-a.md",
+    "docs/validation/stf-02-b1.md",
     "doctrine/core/000_IMMUTABLE_SAFETY.md",
     "doctrine/development/020_DEVELOPMENT_DOCTRINE.md",
     "doctrine/global/010_WORKING_DOCTRINE.md",
@@ -118,6 +123,7 @@
     "doctrine/global/012_NEXT_ACTIONS_DOCTRINE.md",
     "doctrine/project/README.md",
     "doctrine/project/extensions/20261130_STUFAS_INITIAL_IMPORT.md",
+    "doctrine/project/extensions/20261201_LOG_EVIDENCE.md",
     "doctrine/project/extensions/20261201_STUFAS_COORDINATED_MODULES.md",
     "doctrine/project/extensions/README.md",
     "examples/candidate-policy.example.json",
@@ -130,6 +136,7 @@
     "knowledge/checkpoints/stufas/STF_01_A_20261201.md",
     "knowledge/checkpoints/stufas/STF_01_B_20261201.md",
     "knowledge/checkpoints/stufas/STF_02_A_20261201.md",
+    "knowledge/checkpoints/stufas/STF_02_B1_20261201.md",
     "knowledge/contexts/stufas/HISTORICAL_REVIEW_20261130223800.md",
     "knowledge/contexts/stufas/IDENTITY_20261130223800.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md",
@@ -140,6 +147,7 @@
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01A.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01B.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF02A.md",
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF02B1.md",
     "knowledge/decisions/stufas/COORDINATED_MODULES_20261201.md",
     "knowledge/decisions/stufas/COORDINATED_MODULES_20261201_H01.md",
     "knowledge/decisions/stufas/INITIAL_IMPORT_DECISIONS_20261130223800.md",
@@ -148,6 +156,7 @@
     "knowledge/decisions/stufas/PROTOCOL_COMPATIBILITY_20261201.md",
     "knowledge/decisions/stufas/RESOURCE_QUALIFICATION_20261201.md",
     "knowledge/decisions/stufas/RESOURCE_QUALIFICATION_20261201_B.md",
+    "knowledge/decisions/stufas/SCHEDULED_EXECUTION_20261201.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261130223800.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_A2.md",
@@ -156,6 +165,7 @@
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF01A.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF01B.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF02A.md",
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF02B1.md",
     "knowledge/memories/stufas/AUTHOR_DESIGN_INTENT_20261130223800.md",
     "knowledge/requirements/stufas/PROTECTED_MEMORY_SD_RECOVERY_20261130223800.md",
     "knowledge/requirements/stufas/REPOSITORY_REQUIREMENTS_20261130223800.md",
@@ -167,6 +177,7 @@
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF01A.md",
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF01B.md",
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF02A.md",
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF02B1.md",
     "knowledge/sessions/stufas/SESSION_INITIAL_IMPORT_20261130223800.md",
     "legacy/.buildpath",
     "legacy/.editorconfig",
@@ -3113,6 +3124,7 @@
     "protocol/4bcp/registry.json",
     "protocol/4bcp/registry_witness.php",
     "protocol/4bcp/response_witness.php",
+    "protocol/4bcp/scheduled-capabilities.json",
     "protocol/4bcp/vectors.json",
     "protocol/CC-KEP.md",
     "runtime/.gitkeep",
@@ -3127,6 +3139,7 @@
     "scripts/protected_check.py",
     "scripts/protocol_check.py",
     "scripts/review_overlay.py",
+    "scripts/scheduled_check.py",
     "scripts/verify_initial_import.py",
     "scripts/workflow.py",
     "tests/test_benchmark.py",
@@ -3138,6 +3151,7 @@
     "tests/test_portable_workflow.py",
     "tests/test_protected_contract.py",
     "tests/test_protocol_contract.py",
-    "tests/test_readiness.py"
+    "tests/test_readiness.py",
+    "tests/test_scheduled_contract.py"
   ]
 }
